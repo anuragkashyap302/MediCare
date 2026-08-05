@@ -13,7 +13,8 @@ const port  = 4000;
 const allowdOrigins = [
     'http://localhost:5173' , 
 
-    'http://localhost:5174'];
+    'http://localhost:5174',
+   ' https://medicare-admin-0my6.onrender.com'];
 
 //middeware
 app.use(cors(
