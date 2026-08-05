@@ -12,7 +12,8 @@ const port  = 4000;
 
 const allowdOrigins = [
     'http://localhost:5173' , 
-
+     'https://medicare-frontend-8miz.onrender.com',
+     
     'http://localhost:5174',
    ' https://medicare-admin-0my6.onrender.com'];
 
