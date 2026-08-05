@@ -228,8 +228,8 @@ The backend provides endpoints for:
 - Set production values for Clerk, MongoDB, Stripe, and Cloudinary before deploying.
 - Make sure the frontend and admin apps point to the deployed backend URL.
 
-## Why This Project Stands Out
+## Project Stands Out
 
 MediCare is not just a booking form. It is a role-based hospital workflow system that combines patient discovery, doctor operations, admin oversight, online payments, and media handling into one product.
 
-That makes it a strong portfolio project because it demonstrates full-stack architecture, secure auth flows, payment integration, and real-world CRUD management across multiple user roles.
+That makes it a strong  project because it demonstrates full-stack architecture, secure auth flows, payment integration, and real-world CRUD management across multiple user roles.
