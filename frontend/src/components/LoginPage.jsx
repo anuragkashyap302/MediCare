@@ -9,7 +9,7 @@ import { ArrowLeft } from 'lucide-react'
 const STORAGE_KEY = 'doctorToken_v1'
 
 const LoginPage = () => {
-    const API_BASE = "http://localhost:4000"
+    const API_BASE = "https://medicare-backend-d4w7.onrender.com"
     const [formData, setFormData] =  useState({
         email: '',
         password: ''

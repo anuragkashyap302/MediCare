@@ -224,7 +224,7 @@ const AddPage = () => {
 // yaha change kiya hai, pehle form.imageFile tha, ab form.imageFile ko check karne ke baad hi append karo, warna error aayega jab imageFile null hoga doctor router me profile pic likh diye the insted of image
      if (form.imageFile) fd.append("image", form.imageFile);
 
-      const API_BASE = "http://localhost:4000/api";
+      const API_BASE = "https://medicare-backend-d4w7.onrender.com/api";
 
       const res = await fetch(`${API_BASE}/doctors`, {
         method: "POST",
