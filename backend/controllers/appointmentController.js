@@ -112,7 +112,8 @@ export const getAppointmentsByPatient = async(req , res)=>{
         }
 }
 
-// to crate appointment
+// to crate appointment  
+// mail ka feature dena baki hai confinmation pe
 export const createAppointment = async (req, res) => {
     try {
           const {
@@ -416,7 +417,7 @@ export const confirmPayment = async (req, res) => {
   }
 }
 
-// to update appointment
+// to update appointment isme bhi mail ka feature dena baki hai confirmation pe
 export const updateAppointment = async (req, res) => {
     try {
        const { id } = req.params;
@@ -461,7 +462,7 @@ export const updateAppointment = async (req, res) => {
     }
 }
 
-// to cancel appointment
+// to cancel appointment isme me bhi mial ke feature dena if user cancel the appointment
 export const cancelAppointment = async (req, res) => {
     try {
       const { id } = req.params;
