@@ -12,10 +12,12 @@ const port  = 4000;
 
 const allowdOrigins = [
     'http://localhost:5173' , 
-     'https://medicare-frontend-8miz.onrender.com',
+     'https://medicare-frontend-8miz.onrender.com', // for client 
      
     'http://localhost:5174',
-   ' https://medicare-admin-0my6.onrender.com'];
+   ' https://medicare-admin-0my6.onrender.com',   // for admin
+     
+  'https://medicare.anuragkr.me']; // for domain name which i purchased for production
 
 //middeware
 app.use(cors(
